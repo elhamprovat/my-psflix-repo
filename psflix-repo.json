@@ -1,0 +1,30 @@
+{
+  "name": "My Test Repository",
+  "version": "1.0",
+  "sources": [
+    {
+      "title": "Big Buck Bunny",
+      "provider": "Alpha",
+      "priority": 10,
+      "type": "movie",
+      "quality": "720p",
+      "streamUrl": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"
+    },
+    {
+      "title": "Big Buck Bunny",
+      "provider": "Beta",
+      "priority": 20,
+      "type": "movie",
+      "quality": "720p",
+      "streamUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+      "title": "Flower",
+      "type": "series",
+      "season": 1,
+      "episode": 1,
+      "quality": "720p",
+      "streamUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    }
+  ]
+}
